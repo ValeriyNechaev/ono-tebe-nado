@@ -31,4 +31,4 @@ jobs:
       - name: Tests
         uses: ./.github/actions/test-project-action
         with:
-          project: 'ono-tebe-nado'
+          project: 'ono-tebe-nado-ad'
